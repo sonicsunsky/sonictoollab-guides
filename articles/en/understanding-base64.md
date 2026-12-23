@@ -12,6 +12,7 @@ tools:
 ---
 
 # Base64 Encoding Is Not Encryption
+
 Need to encode or decode Base64 right now?
 
 UTF-8 text, files, and images processed 100% locally in your browser—$0 free, zero uploads.

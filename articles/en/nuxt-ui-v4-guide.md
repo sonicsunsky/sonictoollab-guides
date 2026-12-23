@@ -12,6 +12,7 @@ tools:
 ---
 
 # Component Patterns in Nuxt UI v4
+
 Building a maintainable UI for a site with dozens of distinct tools is a challenge. For SonicToolLab, we chose Nuxt UI v4 to ensure a consistent component vocabulary and a stronger accessibility foundation. Custom tool flows still require their own keyboard, contrast, and screen-reader testing.
 
 ## 1\. Atomic Components & Slots

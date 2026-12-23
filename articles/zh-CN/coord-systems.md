@@ -11,6 +11,7 @@ tools:
 ---
 
 # Web 地图坐标系指南
+
 ## 数值案例：往返残差与矩形边界
 
 以下记录来自 2026-11-02 的实际执行。样本由本站制作并以 CC0 发布；不含真实个人资料。下载同一输入、保留相同设置，再比较你的结果。
@@ -96,6 +97,6 @@ WGS 84 与 GPS 使用的参考系统相关。Web Geolocation 返回的经纬度�
 ## 体验本文对应的在线工具
 
 - **[经纬度坐标转换](https://sonictoollab.com/zh-CN/tools/coord-converter)** — 将经纬度坐标转换为其他格式，如度分秒
-- **[location](https://sonictoollab.com/zh-CN/tools/location)**
+- **[Location](https://sonictoollab.com/zh-CN/tools/location)**
 
 > 本文原文与可复现验证记录首发于 [SonicToolLab](https://sonictoollab.com/zh-CN/articles/coord-systems)，更多免费本地浏览器工具与 AI 工作台请访问 [sonictoollab.com](https://sonictoollab.com/zh-CN)。

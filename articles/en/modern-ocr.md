@@ -12,6 +12,7 @@ tools:
 ---
 
 # Browser OCR and Optional AI Processing
+
 ## Worked experiment: one synthetic receipt at two resolutions
 
 These records come from actual runs on 2026-11-02. We created the synthetic samples and release them under CC0; they contain no real personal records. Download the same input, keep the settings, and compare your own output.

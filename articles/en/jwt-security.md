@@ -12,6 +12,7 @@ tools:
 ---
 
 # JWT Decoding and Security Pitfalls
+
 Inspect a JWT header, payload, and expiry locally
 
 Decodes 3-part signed JWT/JWS tokens 100% locally with zero uploads (5-part encrypted JWE requires private keys outside browser decoders).

@@ -11,6 +11,7 @@ tools:
 ---
 
 # Nuxt 部署到 Cloudflare Pages
+
 本站采用 Nuxt 4 混合部署：公开页面预渲染到 `dist`，Pages Function 只把 `/api` 请求交给 Nitro。这样可以减少运行时工作，但也意味着 `404.html`、`robots.txt`、重定向和响应头都属于应用正确性的一部分。
 
 ## 1\. 为什么选择 Cloudflare Pages 部署 Nuxt？

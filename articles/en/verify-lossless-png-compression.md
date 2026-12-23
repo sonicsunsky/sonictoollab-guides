@@ -10,6 +10,7 @@ tools:
 ---
 
 # How to Verify Lossless PNG Compression
+
 Key takeaway: Strict lossless shrinks PNG IDAT payloads while preserving 16-bit color, transparent-pixel RGB, and non-IDAT chunks verbatim
 
 Try the public sample PNG locally in your browser (2,995 B → 998 B, zero uploads), then verify the bytes with the script below.

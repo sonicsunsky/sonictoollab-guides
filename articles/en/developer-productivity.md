@@ -12,6 +12,7 @@ tools:
 ---
 
 # Reproducible Workflows for Developer Tools
+
 Small developer utilities are useful only when their output is predictable. This guide uses the actual SonicToolLab implementation to show how to choose a JSON formatter, Base64 codec, regex tester, or AI helper without trading correctness and privacy for convenience.
 
 ## 1\. Start With a Reproducible Input

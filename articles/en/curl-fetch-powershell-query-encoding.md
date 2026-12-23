@@ -10,6 +10,7 @@ tools:
 ---
 
 # GET Query Encoding in cURL, fetch, and PowerShell
+
 A GET request can still return HTTP 200 after you translate it from cURL to fetch or PowerShell, even when the search filter has changed. A local echo of the raw request target and decoded parameters lets you tell encoding differences from data loss.
 
 ## Start a local request echo

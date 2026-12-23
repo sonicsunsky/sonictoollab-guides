@@ -12,6 +12,7 @@ tools:
 ---
 
 # Privacy Architecture for Online Tools
+
 “Runs in a browser” and “stays on your device” are not the same claim. This audit separates local transformations, server APIs, infrastructure telemetry, and advertising so users can decide what data is appropriate for each tool.
 
 ## 1\. The Problem with Cloud-Only Tools

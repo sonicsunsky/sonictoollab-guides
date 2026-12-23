@@ -11,6 +11,7 @@ tools:
 ---
 
 # Coordinate Systems for Web Mapping
+
 ## Numeric experiment: round-trip residuals and the rectangular boundary
 
 These records come from actual runs on 2026-11-02. We created the synthetic samples and release them under CC0; they contain no real personal records. Download the same input, keep the settings, and compare your own output.
@@ -100,6 +101,6 @@ Conversion can align a known source with a known map provider, but it cannot rep
 ## Try the Online Tools Mentioned in This Guide
 
 - **[Coord Converter](https://sonictoollab.com/tools/coord-converter)** — Convert coordinates (e.g., Lat/Lon to DMS)
-- **[location](https://sonictoollab.com/tools/location)**
+- **[Location](https://sonictoollab.com/tools/location)**
 
 > Originally published with reproducible examples at [SonicToolLab](https://sonictoollab.com/articles/coord-systems). Explore 50+ privacy-first local browser utilities and optional AI studios at [sonictoollab.com](https://sonictoollab.com).

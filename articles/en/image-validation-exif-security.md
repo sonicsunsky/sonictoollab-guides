@@ -13,6 +13,7 @@ tools:
 ---
 
 # Browser Image Validation: Magic Bytes, EXIF, and Pixel Caps
+
 Checking `file.type.startsWith('image/')` and `file.size < 8_000_000` is the most common image-upload validation pattern on the web—and it fails against renamed containers, truncated uploads, rotated smartphone JPEGs whose erase masks land sideways, and 200-kilobyte PNG decompression bombs that allocate gigabytes of RGBA memory. Here is how SonicToolLab validates binary image headers, EXIF orientation, and pixel budgets across both browser tools and server AI endpoints.
 
 ## 1\. Why file extensions, MIME headers, and byte size are insufficient

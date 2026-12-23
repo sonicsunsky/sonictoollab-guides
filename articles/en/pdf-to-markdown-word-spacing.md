@@ -10,6 +10,7 @@ tools:
 ---
 
 # Debug PDF to Markdown Spacing and Line Breaks
+
 A label reads “Lot 42” in a PDF, but searching the Markdown for that phrase finds nothing. Search for `Lot` and `42` separately. If both survive, open the raw Markdown and check whether a space, a newline or nothing separates them.
 
 ## Locate the change in the separator

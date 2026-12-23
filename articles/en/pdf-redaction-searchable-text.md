@@ -11,6 +11,7 @@ tools:
 ---
 
 # Why a Redacted PDF Page Loses Searchable Text
+
 Cover the account reference on page 1 in PDF Studio. You can still read the line item below it, but a text search misses `Bilingual`. On page 2, `Checklist` still turns up. Studio rebuilds the entire marked page as an image, so even words outside the box become pixels.
 
 ## Check one box with three search terms

@@ -11,6 +11,7 @@ tools:
 ---
 
 # Nuxt on Cloudflare Pages
+
 This site uses a hybrid Nuxt 4 deployment: public pages are prerendered into `dist`, while a Pages Function forwards only `/api` requests to Nitro. That split lowers runtime work, but it makes static-output details such as `404.html`, `robots.txt`, redirects, and headers part of application correctness.
 
 ## 1\. Why Cloudflare Pages for Nuxt?

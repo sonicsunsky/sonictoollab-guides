@@ -11,6 +11,7 @@ tools:
 ---
 
 # Nuxt 4 Architecture for a Tool Site
+
 SonicToolLab uses Nuxt 4 for server rendering, file-based routing, server APIs, and a shared Vue component architecture. This article focuses on the Nuxt 4 changes we can verify in this repository rather than making universal performance claims.
 
 ## 1\. The New Directory Structure

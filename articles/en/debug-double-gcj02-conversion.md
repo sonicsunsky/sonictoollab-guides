@@ -10,6 +10,7 @@ tools:
 ---
 
 # Debug Double WGS-84 to GCJ-02 Conversion
+
 A map marker can be hundreds of metres off because raw WGS-84 reached a GCJ-02 map, or because an already converted point was treated as WGS-84 and shifted again. Reproduce both failures with a synthetic point, then trace the handoff between your app and the map SDK.
 
 ## Replay a skipped and a repeated conversion

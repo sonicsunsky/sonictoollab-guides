@@ -12,6 +12,7 @@ tools:
 ---
 
 # JWT 解码与安全风险
+
 本地安全解码 JWT Header、Payload 与过期时间
 
 100% 浏览器本地解析三段式签名 JWT/JWS，绝不上传 Token（五段式加密 JWE 需私钥解密，不在解析范围内）。

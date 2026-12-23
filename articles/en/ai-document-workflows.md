@@ -16,6 +16,7 @@ tools:
 ---
 
 # AI Document Workflows: From Source Files to Deliverables
+
 A reliable AI document workflow is not a single prompt. It is a sequence: capture the source, extract its structure, normalize the content, use AI only where judgment is useful, and verify the exported result. This guide shows how SonicToolLab's document tools fit together without hiding the boundary between local and cloud processing.
 
 ## 1\. Map the job before choosing a tool

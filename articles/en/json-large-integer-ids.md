@@ -10,6 +10,7 @@ tools:
 ---
 
 # Why JSON.parse Changes Large Integer IDs in JavaScript
+
 If an order ID ends in `993` in the network response and `992` in JavaScript, save the raw response before opening it in a formatter. A console view of an already parsed object can conceal where the digits changed.
 
 ## Reproduce the collision with two adjacent IDs

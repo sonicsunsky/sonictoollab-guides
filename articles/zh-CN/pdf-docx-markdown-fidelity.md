@@ -13,6 +13,7 @@ tools:
 ---
 
 # PDF 与 Word 转 Markdown 保真度实测：结构保留与排版损耗
+
 想直接把 PDF 或 Word 转成保留标题与表格的 Markdown？
 
 100% 浏览器本地运行，零上传即时预览并标出多栏/扫描页边界。
@@ -34,7 +35,7 @@ tools:
 
 下表列出多级标题、双栏排版、合并单元格与页眉页脚等六类检查项，适用于从[文档转 Markdown](https://sonictoollab.com/zh-CN/tools/document-to-markdown)提取到[Markdown 转 Word/PDF](https://sonictoollab.com/zh-CN/tools/markdown-converter)导出的往返检查。
 
-<table><thead><tr><th>原始文档结构</th><th>DOCX → Markdown 提取表现</th><th>文本型 PDF → Markdown 提取表现</th><th>Markdown → DOCX / PDF 导出表现</th></tr></thead><tbody><tr><td>多级标题（H1–H4）</td><td>使用 Word 原生“标题 1–4”样式时精准保留；仅手动加粗调大字号的正文仍归为普通段落</td><td>启发式还原——独立大字号行可能保持普通文本，需人工补标 <code>#</code> 号</td><td>精准映射——<code>#</code> 至 <code>####</code> 自动生成带大纲层级的规范标题</td></tr><tr><td>单栏段落、加粗斜体与超链接</td><td>段落、强调样式与内嵌链接高保真保留</td><td>单栏常规排版良好；英文跨行连字符断词需留意拼接</td><td>行距、段距与内联代码样式统一整洁</td></tr><tr><td>学术论文或简报双栏布局</td><td>按 XML 流顺序输出，通常保持正确阅读先后</td><td>栏间距过窄时易把左右两栏同一高度的两行横向拼成一句</td><td>统一输出为高可读性的单栏流式版面</td></tr><tr><td>常规网格表格 vs. 跨行跨列合并表</td><td>规整二维表格完整保留；含 <code>rowspan</code>/<code>colspan</code> 的复杂表会被扁平化（标准 Markdown 表不支持合并格）</td><td>PDF 表格边框只是独立矢量线条，多列数字常退化为空格分隔文本</td><td>标准管道表导出为带边框网格表；超过 6 列的宽表需检查纸张横向折行</td></tr><tr><td>重复页眉、页脚与页码</td><td>默认自动忽略（位于独立的 <code>header/footer.xml</code> 中，不污染正文）</td><td>每页顶部和底部的页眉页码会被当作普通正文提取进来，需手动清理</td><td>输出干净正文页；如需公司页眉可在导出后套用 Word 母版</td></tr><tr><td>纯扫描件或嵌入位图图表</td><td>仅保留替代文本或图注，图片内部文字不会自动转写</td><td>无文字图层时提取结果为空白</td><td>文字提取改用<a href="/zh-CN/tools/ocr" class="">OCR 工具</a>；保留版面快照改用<a href="/zh-CN/tools/pdf-converter" class="">PDF 转换器</a></td></tr></tbody></table>
+<table><thead><tr><th>原始文档结构</th><th>DOCX → Markdown 提取表现</th><th>文本型 PDF → Markdown 提取表现</th><th>Markdown → DOCX / PDF 导出表现</th></tr></thead><tbody><tr><td>多级标题（H1–H4）</td><td>使用 Word 原生“标题 1–4”样式时精准保留；仅手动加粗调大字号的正文仍归为普通段落</td><td>启发式还原——独立大字号行可能保持普通文本，需人工补标 <code>#</code> 号</td><td>精准映射——<code>#</code> 至 <code>####</code> 自动生成带大纲层级的规范标题</td></tr><tr><td>单栏段落、加粗斜体与超链接</td><td>段落、强调样式与内嵌链接高保真保留</td><td>单栏常规排版良好；英文跨行连字符断词需留意拼接</td><td>行距、段距与内联代码样式统一整洁</td></tr><tr><td>学术论文或简报双栏布局</td><td>按 XML 流顺序输出，通常保持正确阅读先后</td><td>栏间距过窄时易把左右两栏同一高度的两行横向拼成一句</td><td>统一输出为高可读性的单栏流式版面</td></tr><tr><td>常规网格表格 vs. 跨行跨列合并表</td><td>规整二维表格完整保留；含 <code>rowspan</code>/<code>colspan</code> 的复杂表会被扁平化（标准 Markdown 表不支持合并格）</td><td>PDF 表格边框只是独立矢量线条，多列数字常退化为空格分隔文本</td><td>标准管道表导出为带边框网格表；超过 6 列的宽表需检查纸张横向折行</td></tr><tr><td>重复页眉、页脚与页码</td><td>默认自动忽略（位于独立的 <code>header/footer.xml</code> 中，不污染正文）</td><td>每页顶部和底部的页眉页码会被当作普通正文提取进来，需手动清理</td><td>输出干净正文页；如需公司页眉可在导出后套用 Word 母版</td></tr><tr><td>纯扫描件或嵌入位图图表</td><td>仅保留替代文本或图注，图片内部文字不会自动转写</td><td>无文字图层时提取结果为空白</td><td>文字提取改用<a href="https://sonictoollab.com/zh-CN/tools/ocr" class="">OCR 工具</a>；保留版面快照改用<a href="https://sonictoollab.com/zh-CN/tools/pdf-converter" class="">PDF 转换器</a></td></tr></tbody></table>
 
 ## 3\. 十秒钟排查“PDF 提取为空或乱码”的两类根因
 
