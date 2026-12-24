@@ -30,7 +30,7 @@ A check for any text anywhere in the file passes both the second and fifth expor
 
 ## Repeat the check page by page with PDF.js
 
-For an automated check, save this as `check.mjs` alongside the sample exports in a Node.js 24 project with `[[email protected]](https://sonictoollab.com/cdn-cgi/l/email-protection)` installed. It reads one local file or standard input. The first column is the page position. The checker reports matching terms, `empty`, `number only` for the page’s own number, or `other text` if different text survived.
+For an automated check, save this as `check.mjs` alongside the sample exports in a Node.js 24 project with `pdfjs-dist@6.4.299` installed. It reads one local file or standard input. The first column is the page position. The checker reports matching terms, `empty`, `number only` for the page’s own number, or `other text` if different text survived.
 
 ```
 import { readFileSync } from 'node:fs'

@@ -30,7 +30,7 @@ tools:
 
 ## 用 PDF.js 复核每一页
 
-如需自动复核，在已安装 `[[email protected]](https://sonictoollab.com/cdn-cgi/l/email-protection)` 的 Node.js 24 项目中，将脚本保存为 `check.mjs`，与示例导出文件放在一起。它在本地读取一个文件，也接受标准输入。首列是页序号，`empty` 表示空白，`number only` 表示只提取到对应页码。`other text` 表示有其他文字却没找到测试词。
+如需自动复核，在已安装 `pdfjs-dist@6.4.299` 的 Node.js 24 项目中，将脚本保存为 `check.mjs`，与示例导出文件放在一起。它在本地读取一个文件，也接受标准输入。首列是页序号，`empty` 表示空白，`number only` 表示只提取到对应页码。`other text` 表示有其他文字却没找到测试词。
 
 ```
 import { readFileSync } from 'node:fs'

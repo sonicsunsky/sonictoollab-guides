@@ -17,10 +17,12 @@ Official documentation and reproducible engineering guides repository for **[Son
 - **Reproducible CC0 Samples:** [https://sonictoollab.com/samples](https://sonictoollab.com/samples)
 - **Product Hunt:** [producthunt.com/products/sonictoollab](https://www.producthunt.com/products/sonictoollab)
 
-## Bilingual Engineering Guides (21)
+## Bilingual Engineering Guides (23)
 
 | Date | English Guide | 中文版 | Related Online Tools | Original |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 | [Debug BD-09 to WGS-84 Round-Trip Drift](articles/en/bd09-wgs84-roundtrip-residuals.md) | [中文](articles/zh-CN/bd09-wgs84-roundtrip-residuals.md) | [Coord Converter](https://sonictoollab.com/tools/coord-converter) | [Canonical](https://sonictoollab.com/articles/bd09-wgs84-roundtrip-residuals) |
+| 2026-12-24 | [cURL -d vs --data-binary vs fetch POST Bodies](articles/en/curl-post-body-newlines-content-type.md) | [中文](articles/zh-CN/curl-post-body-newlines-content-type.md) | [API & cURL Converter](https://sonictoollab.com/tools/curl-builder) | [Canonical](https://sonictoollab.com/articles/curl-post-body-newlines-content-type) |
 | 2026-12-23 | [Debug PDF to Markdown Spacing and Line Breaks](articles/en/pdf-to-markdown-word-spacing.md) | [中文](articles/zh-CN/pdf-to-markdown-word-spacing.md) | [Doc to Markdown](https://sonictoollab.com/tools/document-to-markdown) | [Canonical](https://sonictoollab.com/articles/pdf-to-markdown-word-spacing) |
 | 2026-12-23 | [Why a Redacted PDF Page Loses Searchable Text](articles/en/pdf-redaction-searchable-text.md) | [中文](articles/zh-CN/pdf-redaction-searchable-text.md) | [PDF Studio](https://sonictoollab.com/tools/pdf-studio), [Doc to Markdown](https://sonictoollab.com/tools/document-to-markdown) | [Canonical](https://sonictoollab.com/articles/pdf-redaction-searchable-text) |
 | 2026-12-16 | [How to Verify Lossless PNG Compression](articles/en/verify-lossless-png-compression.md) | [中文](articles/zh-CN/verify-lossless-png-compression.md) | [Image Compressor](https://sonictoollab.com/tools/image-compressor) | [Canonical](https://sonictoollab.com/articles/verify-lossless-png-compression) |
