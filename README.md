@@ -17,10 +17,12 @@ Official documentation and reproducible engineering guides repository for **[Son
 - **Reproducible CC0 Samples:** [https://sonictoollab.com/samples](https://sonictoollab.com/samples)
 - **Product Hunt:** [producthunt.com/products/sonictoollab](https://www.producthunt.com/products/sonictoollab)
 
-## Bilingual Engineering Guides (23)
+## Bilingual Engineering Guides (25)
 
 | Date | English Guide | 中文版 | Related Online Tools | Original |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-30 | [Strip JPEG, PNG, and WebP Metadata Safely](articles/en/strip-image-metadata-jpeg-png-webp.md) | [中文](articles/zh-CN/strip-image-metadata-jpeg-png-webp.md) | [Privacy Redactor & Metadata Cleaner](https://sonictoollab.com/tools/privacy-studio), [Image Compressor](https://sonictoollab.com/tools/image-compressor), [Image Converter](https://sonictoollab.com/tools/image-converter) | [Canonical](https://sonictoollab.com/articles/strip-image-metadata-jpeg-png-webp) |
+| 2026-12-30 | [Debug TOTP Base32, otpauth, and Clock Drift](articles/en/debug-totp-base32-otpauth-rfc6238.md) | [中文](articles/zh-CN/debug-totp-base32-otpauth-rfc6238.md) | [TOTP Authenticator](https://sonictoollab.com/tools/totp-generator), [URL Encoder/Decoder](https://sonictoollab.com/tools/urlcode), [Base64 Converter](https://sonictoollab.com/tools/base64) | [Canonical](https://sonictoollab.com/articles/debug-totp-base32-otpauth-rfc6238) |
 | 2026-12-24 | [Debug BD-09 to WGS-84 Round-Trip Drift](articles/en/bd09-wgs84-roundtrip-residuals.md) | [中文](articles/zh-CN/bd09-wgs84-roundtrip-residuals.md) | [Coord Converter](https://sonictoollab.com/tools/coord-converter) | [Canonical](https://sonictoollab.com/articles/bd09-wgs84-roundtrip-residuals) |
 | 2026-12-24 | [cURL -d vs --data-binary vs fetch POST Bodies](articles/en/curl-post-body-newlines-content-type.md) | [中文](articles/zh-CN/curl-post-body-newlines-content-type.md) | [API & cURL Converter](https://sonictoollab.com/tools/curl-builder) | [Canonical](https://sonictoollab.com/articles/curl-post-body-newlines-content-type) |
 | 2026-12-23 | [Debug PDF to Markdown Spacing and Line Breaks](articles/en/pdf-to-markdown-word-spacing.md) | [中文](articles/zh-CN/pdf-to-markdown-word-spacing.md) | [Doc to Markdown](https://sonictoollab.com/tools/document-to-markdown) | [Canonical](https://sonictoollab.com/articles/pdf-to-markdown-word-spacing) |
@@ -62,13 +64,13 @@ Official documentation and reproducible engineering guides repository for **[Son
 | [CSV & Table Studio](https://sonictoollab.com/tools/table-studio) | Open CSV, TSV and XLSX, inspect columns, clean rows, chart values, and export locally. |
 | [Privacy Redactor & Metadata Cleaner](https://sonictoollab.com/tools/privacy-studio) | Mask text and images locally, remove common photo and PDF metadata, and clean tracking links. |
 | [TOTP Authenticator](https://sonictoollab.com/tools/totp-generator) | Generate time-based 2FA codes locally from a Base32 secret, otpauth link or QR image. No secret storage. |
+| [AI Big-Screen Dashboard Generator](https://sonictoollab.com/tools/ai-dashboard-screen) | Describe a command-center big screen to preview responsive pure-SVG/CSS templates and export standalone HTML, Vue 3, or React code with Pro or AI credits. |
+| [Google AdSense Readiness Checker](https://sonictoollab.com/tools/adsense-checker) | Check public pages, privacy disclosures and crawler access before applying. Get prioritized fixes using Pro units or purchased AI credits. |
 | [AI Word Document Generator](https://sonictoollab.com/tools/ai-word-generator) | Create reports, meeting minutes, and proposals from a prompt and optional Word, Excel, or PDF references. Preview and download an editable Word file. |
 | [AI Image Editor](https://sonictoollab.com/tools/ai-image-editor) | Edit images with natural-language prompts, continue refining results, erase objects, adjust aspect ratio, preview, and download. |
 | [AI Sync Translator](https://sonictoollab.com/tools/translator) | Translate text into one or more selected languages with configurable tone and terminology preservation. |
 | [AI Resume Optimization](https://sonictoollab.com/tools/ai-resume) | Upload Word or PDF resume, get AI diagnosis, optimization, and generate a beautiful PDF with career guidance. |
 | [Mind Map](https://sonictoollab.com/tools/mind-map) | Generate detailed structured mind maps based on keywords using AI |
-| [PPT Generator](https://sonictoollab.com/tools/ppt-generator) | Generate a structured presentation draft from a topic using AI |
-| [OCR Text Recognition](https://sonictoollab.com/tools/ocr) | Extract text from images with AI-enhanced accuracy |
 
 See the full catalog at [https://sonictoollab.com/tools](https://sonictoollab.com/tools).
 
